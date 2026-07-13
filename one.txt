@@ -2,6 +2,3 @@ one
 111
 
 adad
-
-another feature
-hello three
